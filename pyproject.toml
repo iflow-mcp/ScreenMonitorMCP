@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "screenmonitormcp-v2"
+name = "iflow-mcp_screenmonitormcp-v2"
 version = "2.0.9"
 description = "A revolutionary Model Context Protocol (MCP) server that gives AI real-time vision capabilities and enhanced UI intelligence power"
 readme = "README.md"
